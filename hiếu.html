@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<!-- Bài 7: Khai báo cấu trúc cơ bản của trang web HTML -->
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <title>Giới thiệu bản thân - Dương Trịnh Kim Hiếu</title>
+
+    <!-- Bài 13 & 14: Sử dụng CSS nội bộ (Internal CSS) để định dạng văn bản và thêm màu sắc -->
+    <style>
+        body {
+            font-family: Arial, sans-serif; /* Phông chữ (Bài 14) */
+            font-size: 16px;                /* Cỡ chữ (Bài 14) */
+            line-height: 1.6;               /* Khoảng cách dòng (Bài 14) */
+            background-color: #ffe6e6;      /* Nền ngoài màu đỏ cực nhạt */
+            color: #333333;                 /* Màu chữ chính */
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Khung chính màu trắng chứa toàn bộ nội dung */
+        .khung-chinh {
+            background-color: #ffffff;      /* Màu trắng */
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 25px;
+            border: 2px solid #ff9999;      /* Viền đỏ nhạt */
+            border-radius: 10px;
+        }
+
+        /* Phần đầu trang nổi bật với nền đỏ nhạt, chữ trắng */
+        .dau-trang {
+            background-color: #e74646;      /* Đỏ nhạt tươi */
+            color: #ffffff;                 /* Chữ trắng */
+            text-align: center;             /* Căn giữa văn bản (Bài 14) */
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .dau-trang h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        /* Thanh liên kết nhanh */
+        .menu {
+            background-color: #fff5f5;
+            text-align: center;
+            padding: 10px;
+            margin: 15px 0;
+            border: 1px solid #ffcccc;
+            border-radius: 5px;
+        }
+
+        .menu a {
+            color: #d63031;
+            font-weight: bold;              /* Chữ in đậm (Bài 14) */
+            text-decoration: none;          /* Bỏ gạch chân mặc định (Bài 14) */
+            margin: 0 12px;
+        }
+
+        .menu a:hover {
+            text-decoration: underline;     /* Rê chuột vào sẽ gạch chân */
+        }
+
+        /* Tiêu đề các mục */
+        h2 {
+            color: #e63946;
+            border-bottom: 2px solid #ffb3b3;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        /* Định dạng bảng (Bài 9) */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #f76565;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #ff7b7b;      /* Nền tiêu đề bảng đỏ nhạt */
+            color: #ffffff;                 /* Chữ trắng */
+        }
+
+        tr:nth-child(even) {
+            background-color: #fff5f5;      /* Xen kẽ hàng màu đỏ siêu nhạt cho đẹp */
+        }
+
+        /* Ảnh đại diện */
+        .anh-dai-dien {
+            border: 3px solid #e03838;
+            border-radius: 8px;
+        }
+
+        /* Nút gửi trong biểu mẫu */
+        .nut-gui {
+            background-color: #34e7f000;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .chan-trang {
+            text-align: center;
+            font-style: italic;             /* Chữ nghiêng (Bài 14) */
+            color: #888888;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bài 8: Thẻ div tạo khối chứa nội dung -->
+    <div class="khung-chinh">
+
+        <!-- PHẦN ĐẦU TRANG -->
+        <div class="dau-trang">
+            <h1>XIN CHÀO, MÌNH LÀ Dương Trịnh Kim Hiếu!</h1>
+            <p>Học sinh lớp 12A2 - Đến từ tỉnh Lâm Đồng</p>
+        </div>
+
+        <!-- Bài 10: Tạo liên kết nội bộ đến các phần trong trang -->
+        <div class="menu">
+            <a href="#thong-tin">Thông tin cá nhân</a> |
+            <a href="#so-thich">Sở thích & Mục tiêu</a> |
+            <a href="#giai-tri">đa phương tiện</a> |
+            <a href="#lien-he">Nhắn tin cho mình</a>
+        </div>
+
+        <!-- PHẦN 1: THÔNG TIN CÁ NHÂN (Bài 8 & Bài 9) -->
+        <h2 id="thong-tin">1. Thông tin cá nhân</h2>
+        <p>
+            Chào mọi người! Mình tên là <strong>Dương Trịnh Kim Hiếu </strong>, năm nay <strong>17 tuổi</strong>. 
+            Hiện tại mình đang học lớp <em>12A2</em> và sinh sống tại 
+            <mark style="background-color: #ffd6d6;">Lâm Đồng</mark> mát mẻ. 
+            Màu sắc yêu thích nhất của mình là <span style="color: #e63946; font-weight: bold;">trắng</span> hồng <strong> màu xanh</strong>
+        </p>
+
+        <!-- Bài 9: Tạo bảng thông tin -->
+        <table>
+            <caption><strong>Bảng tóm tắt hồ sơ của tui</strong></caption>
+            <tr>
+                <th>Hạng mục</th>
+                <th>Thông tin chi tiết</th>
+            </tr>
+            <tr>
+                <td>Họ và tên</td>
+                <td>Dương Trịnh kim Hiếu</td>
+            </tr>
+            <tr>
+                <td>Tuổi / Lớp</td>
+                <td>17 tuổi - Lớp 12A2</td>
+            </tr>
+            <tr>
+                <td>Nơi sống</td>
+                <td>Tỉnh Lâm Đồng</td>
+            </tr>
+            <tr>
+                <td>Màu yêu thích</td>
+                <td>màu hồng</td>
+            </tr>
+        </table>
+
+        <!-- PHẦN 2: SỞ THÍCH & MỤC TIÊU (Bài 9: Danh sách) -->
+        <h2 id="so-thich">2. Sở thích & Mong muốn tương lai</h2>
+        
+        <p><strong>Những sở thích hàng ngày của mình:</strong></p>
+        <ul>
+            <li> đi chơi</li>
+            <li> chụp hình.</li>
+            <li> yêu gia đình </li>
+        </ul>
+
+        <p><strong>Mục tiêu và mong muốn trong tương lai:</strong></p>
+        <ol>
+            <li>Hoàn thành thật tốt kỳ thi lớp 12 sắp tới.</li>
+            <li> Làm giáo viên</li>
+            <li><strong>Mục tiêu lớn nhất:</strong> <mark style="background-color: #ffd6d6;">Hạnh phúc bên gia đình</mark> hoàn thiện bản thân</li>
+        </ol>
+
+        <!-- PHẦN 3: CHÈN ẢNH, NHẠC, KHUNG NỘI TUYẾN (Bài 11) -->
+        <h2 id="giai-tri">3.Hình ảnh, âm nhạc</h2>
+        
+        <p><strong>Ảnh đại diện của mình:</strong></p>
+        <!-- Thay "avatar.jpg" bằng tên file ảnh của bạn để cùng thư mục với file html -->
+        <img src="D:\tiên cute\957886856_4622133294780770_2673301431131548023_n.jpg" alt="Ảnh đại diện của Dương Trịnh Kim Hiếu" width="200">
+        <br><br>
+
+        <p><strong>Bài nhạc mình hay nghe khi chơi game:</strong></p>
+        <!-- Thay "nhac.mp3" bằng tên file nhạc mp3 trong máy bạn -->
+        <audio controls>
+            <source src="C:\Users\K NGAI\Downloads\CHỜ ANH VỀ.mp3" type="audio/mpeg">
+            Trình duyệt của bạn không hỗ trợ phát âm thanh.
+        </audio>
+        <br><br>
+
+       
+        </iframe>
+
+        <p>
+            👉 Xem thêm thông tin về quê hương mình tại: 
+            <!-- Bài 10: Liên kết ngoài -->
+            <a href="https://vi.wikipedia.org/wiki/L%C3%A2m_%C4%90%E1%BB%93ng" target="_blank" style="color: #e63946;">
+                Wikipedia - Tỉnh Lâm Đồng
+            </a>
+        </p>
+
+        <!-- PHẦN 4: BIỂU MẪU LÀM QUEN (Bài 12) -->
+        <h2 id="lien-he">4. Kết bạn & Nhắn tin với Kim Hiếu</h2>
+        <form action="#" method="post">
+            <p>
+                <label for="ten">Tên của bạn:</label><br>
+                <input type="text" id="ten" name="ten" placeholder="Nhập tên của bạn..." style="width: 60%; padding: 6px;">
+            </p>
+
+            <p>
+                Bạn muốn làm gì cùng mình?<br>
+                <input type="radio" id="game" name="hoatdong" value="game">
+                <label for="game">đi ăn hay đi chơi</label><br>
+                <input type="radio" id="dichoi" name="hoatdong" value="dichoi">
+                <label for="dichoi">đá bóng</label><br>
+                <input type="radio" id="khac" name="hoatdong" value="khac">
+                <label for="khac">Chuyện khác</label>
+            </p>
+
+            <p>
+                <label for="loinhan">Lời nhắn gửi đến Kim Hiếu:</label><br>
+                <textarea id="loinhan" name="loinhan" rows="4" style="width: 60%; padding: 6px;" placeholder="Viết gì đó vui vẻ đi..."></textarea>
+            </p>
+
+            <input class="nut-gui" type="submit" value="Gửi lời nhắn">
+        </form>
+
+    </div>
+
+</body>
+</html>
